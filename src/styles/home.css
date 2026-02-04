@@ -1,0 +1,146 @@
+/* ===== Home Page Wrapper ===== */
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a66c2, #5f9cff, #7b6cf6);
+  padding-bottom: 40px;
+}
+
+/* ===== Layout ===== */
+.home-layout {
+  max-width: 1200px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1fr 2.5fr 1fr;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* ===== LEFT SIDEBAR ===== */
+.left-sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+}
+
+.profile-card {
+  background: linear-gradient(135deg, #ffffff, #f4f7ff);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.profile-card h4 {
+  margin-bottom: 5px;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.sidebar-box {
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+/* ===== FEED ===== */
+.feed {
+  min-width: 0;
+}
+
+/* Search results */
+.search-results {
+  background: linear-gradient(135deg, #ffffff, #f8fbff);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.profile-result {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profile-result:hover {
+  background: #f3f2ef;
+}
+
+.profile-result i {
+  font-size: 32px;
+  color: #0a66c2;
+}
+
+.profile-result p {
+  font-size: 13px;
+  color: #555;
+}
+
+.no-results {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+/* ===== RIGHT SIDEBAR ===== */
+.right-sidebar {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+  background: linear-gradient(135deg, #ffffff, #f4f7ff);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.right-sidebar h4 {
+  margin-bottom: 10px;
+}
+
+.right-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.right-sidebar li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.right-sidebar li:hover {
+  color: #0a66c2;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .home-layout {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-sidebar {
+    display: none;
+  }
+}
